@@ -4,10 +4,12 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/rizalarkana77/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/rizalarkana77/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 
-Entry for the make.fun competition "The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up".
+A make.fun one-liner where the bed refuses to let go.
 
-The bed as a possessive partner: cold floor, colder inbox, and a secret deal with the alarm clock.
+Floor cold, inbox colder, alarm clock already bribed:
+the stakes climb until the committed-relationship twist lands.
 
-`main.py` is pure Python standard library. It validates the one-line, max-280-character gate and writes the text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+Standard library only. `main.py` enforces the single-line,
+280-character gate, then saves the excuse as `entry.txt`.
 
-Run: `python3 main.py`
+Try `python3 main.py`.
